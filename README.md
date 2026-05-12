@@ -139,21 +139,14 @@ Vi løyste det slik:
 
 ### Alternativ vi diskuterte men ikkje brukte
 
-- **Moosh (Moodle Shell)**: CLI med innebygde kommandoar for
-  course/user/activity-CRUD. Ville erstatta både SQL- og PHP-snarvegane
-  våre med eitt kommandolinjeverktøy. Krev installasjon i containeren.
-- **IMS Common Cartridge / `.imscc`**: Standard pakkeformat for
-  portabelt kursinnhald. Kan lese inn til Moodle (og Canvas/Blackboard).
-  Krev XML-manifest, QTI-format for quizar, og at CC-import-pluginet er
-  aktivert. Ville fjerna behovet for *både* SQL og PHP, mot kost av
-  meir avansert byggjeprosess.
-- **SCORM**: Pakkeformat med runtime-tracking-API. Overkill for reint
-  informativt innhald, men relevant viss vi vil rapportere progresjon
-  per modul i eit eksternt LMS.
-- **Moodle Backup (`.mbz`)**: Moodle-spesifikt zip-format. Enklare
-  enn CC, men ikkje portabelt mellom LMS.
+Local plugin med custom REST-endepunkt, Moosh, IMS Common Cartridge,
+SCORM og Moodle Backup (`.mbz`) er alle relevante verktøy som kunne
+erstatta heile eller delar av snarvegane våre. Kvar har sine
+trade-offs – val avhenger av om du er lokal vs fjern, éingongs vs
+gjentakande, og om du treng portabilitet mellom LMS-ar.
 
-Sjå seksjonen «Vegen vidare» under for kva som bør prioriterast.
+Sjå [`docs/integration-strategy.md`](docs/integration-strategy.md)
+for ein full gjennomgang og konkret tilråding om vegen vidare.
 
 ### Copyright
 
